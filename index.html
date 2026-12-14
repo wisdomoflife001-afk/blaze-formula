@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BLAZE FORMULA | Chapter01</title>
-<meta name="description" content="スマホ・PCで遊べる無料のフォーミュラレース。XからはSafariやChromeで開いてプレイ。">
-<meta property="og:title" content="BLAZE FORMULA">
-<meta property="og:description" content="スマホ・PCで遊べる無料のフォーミュラレース。ダウンロード不要。">
+<title>BLAZE アプリ一覧 | Chapter01</title>
+<meta name="description" content="Chapter01のレースゲームをitch.ioでチェック。XからはSafariやChromeで開いてプレイ。">
+<meta property="og:title" content="BLAZE アプリ一覧">
+<meta property="og:description" content="Chapter01のレースゲームをitch.ioでチェック。好きな作品を選んでプレイ。">
 <meta property="og:image" content="https://img.itch.zone/aW1nLzMzNjE2MTU5LmpwZw==/original/tKcHdA.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <style>
@@ -15,7 +15,10 @@ body{margin:0;background:radial-gradient(ellipse at top,#232936,transparent 75%)
 main{width:min(100%,530px);padding:24px}
 header,footer{display:flex;justify-content:space-between;align-items:center;font:bold 12px Arial;letter-spacing:2px}
 header:after{content:"";width:64px;height:16px;background:repeating-conic-gradient(#eee 0 25%,transparent 0 50%) 0/16px 16px;transform:skew(-18deg)}
-img{display:block;width:100%;max-height:31svh;object-fit:contain;margin:20px auto;background:#060709;border-bottom:3px solid #ff4725}
+.covers{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin:20px auto;border-bottom:3px solid #ff4725}
+img{display:block;width:100%;grid-column:span 2}
+img:nth-child(-n+2){grid-column:span 3}
+@media(max-height:700px){.covers{grid-template-columns:repeat(5,1fr)}.covers img{grid-column:span 1}}
 h1{font:italic 1000 min(8.7vw,46px)/1 Arial,sans-serif;letter-spacing:-.055em;margin:0}
 span{color:#ff5736}
 p{margin:10px 0 16px;color:#c8ced8;font-size:14px}
@@ -35,21 +38,27 @@ footer{color:#abb2bf;border-top:1px solid #363b44;padding-top:16px;margin-top:24
 <body>
 <main>
 <header>CHAPTER01</header>
-<img src="https://img.itch.zone/aW1nLzMzNjE2MTU5LmpwZw==/original/tKcHdA.jpg" alt="" onerror="this.hidden=true;this.style.display='none'">
-<h1><span>BLAZE</span> FORMULA</h1>
-<p>スマホ・PC対応　/　無料　/　ダウンロード不要</p>
+<div class="covers">
+  <img src="https://img.itch.zone/aW1nLzMzNjg2OTY0LmpwZw==/315x250%23c/u7fQaQ.jpg" alt="KART DEMO">
+  <img src="https://img.itch.zone/aW1nLzMzNjE2MTU5LmpwZw==/315x250%23c/0BR2uO.jpg" alt="FORMULA">
+  <img src="https://img.itch.zone/aW1nLzMyNTk4NzQ3LmpwZw==/315x250%23c/B%2BWXoX.jpg" alt="MECHA RACING">
+  <img src="https://img.itch.zone/aW1nLzMxOTI1Nzc3LnBuZw==/315x250%23c/uMkS29.png" alt="RALLY">
+  <img src="https://img.itch.zone/aW1nLzMyOTIwNDQ4LmpwZw==/315x250%23c/GkDT5l.jpg" alt="WAGON CUP">
+</div>
+<h1><span>BLAZE</span> アプリ一覧</h1>
+<p>カート、フォーミュラ、ラリーなどから好きなレースを選ぼう。</p>
 <section>
 <b>Xアプリから開いた方へ</b>
-<p>「…」や共有メニューから「ブラウザで開く」を選んでください。見つからない場合は、ゲームのURLをコピーしてSafariやChromeに貼り付けてください。</p>
+<p>「…」や共有メニューから「ブラウザで開く」を選んでください。見つからない場合は、アプリ一覧のURLをコピーしてSafariやChromeに貼り付けてください。</p>
 </section>
-<a id="play" href="https://chapter01.itch.io/astororacer">itch.io でプレイ　↗</a>
-<p>ゲームページで「Run game」を押すとスタートします。</p>
+<a id="play" href="https://chapter01.itch.io/">itch.io のアプリ一覧を開く　↗</a>
+<p>一覧から作品を選び、「Run game」を押してください。</p>
 <div id="copyBox" hidden>
-<button type="button" id="copy">ゲームのURLをコピー</button>
-<input id="url" readonly hidden aria-label="ゲームのURL">
+<button type="button" id="copy">アプリ一覧のURLをコピー</button>
+<input id="url" readonly hidden aria-label="アプリ一覧のURL">
 <div role="status" id="message"></div>
 </div>
-<footer>FORMULA RACING <div>WEB EDITION</div></footer>
+<footer>BLAZE SERIES <div>WEB EDITION</div></footer>
 </main>
 <script>
 const play = document.querySelector('#play');
